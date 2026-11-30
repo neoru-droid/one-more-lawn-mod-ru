@@ -1,5 +1,7 @@
 # One More Lawn - Мод-меню и таблица .CT
 
+**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/one-more-lawn/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/67ce4af5-4975-4f8e-9f0c-e64ab7899433)**
+
 Скорость косилки `x2.5`, широкая дека `4.4 м`, бесконечное топливо, покос участка `18x18 м`, деньги и смена погоды + таблица `.CT` (`v1.0`, версия `1.0.3`, Windows и Steam Deck).
 
 ## Скачать
