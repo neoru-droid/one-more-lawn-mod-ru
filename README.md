@@ -1,3 +1,37 @@
+<!-- NEORU_EN_START -->
+[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/one-more-lawn/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/67ce4af5-4975-4f8e-9f0c-e64ab7899433)
+
+# One More Lawn - Mod Menu & Cheat Engine Table (.CT)
+
+In-game F1 mod menu and .CT table v1.0: 2.5x mower speed, 4.4m cutting deck, infinite fuel, 18x18m instant mow, cash, and weather control.
+
+Interface: RU (EN update planned)
+
+## Features
+
+- 2.5x mower speed, 4.4m wide deck, and instant 18x18m area mowing
+- Infinite fuel, full golf cart battery charge, and high jump
+- Cash injection, weather switching, time-of-day control, and Cheat Engine .CT table
+
+## Install
+
+1. Download the latest archive from Releases or Boosty and extract the full folder.
+2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+
+VirusTotal: [1/66](https://www.virustotal.com/gui/file/e71f50bf086d9c1f948da29a3110cd027486da34e2ac05abe2ad28eedbcb8a72) (`OneMoreLawn-Trainer-RU-v1.0.zip`)
+
+## Links
+
+- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/one-more-lawn/)
+- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/67ce4af5-4975-4f8e-9f0c-e64ab7899433)
+- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
+- [All games catalog](https://neoru-droid.github.io/en/)
+<!-- NEORU_EN_END -->
+
+---
+
+<a id="ru"></a>
+
 # One More Lawn - Мод-меню и таблица .CT
 
 **[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/one-more-lawn/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/67ce4af5-4975-4f8e-9f0c-e64ab7899433)**
