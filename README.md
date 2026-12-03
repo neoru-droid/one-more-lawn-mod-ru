@@ -16,14 +16,14 @@ Interface: RU (EN update planned)
 ## Install
 
 1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+2. On Windows extract and use `.omlmod` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
-VirusTotal: [1/66](https://www.virustotal.com/gui/file/e71f50bf086d9c1f948da29a3110cd027486da34e2ac05abe2ad28eedbcb8a72) (`OneMoreLawn-Trainer-RU-v1.0.zip`)
+VirusTotal: [0/61](https://www.virustotal.com/gui/file/64a8f9ea864020d71043ed7d13b8224e67478759c7a3efd4a5173276e03b051d) (`OneMoreLawn-ModMenu-RU-v1.1.zip`)
 
 ## Links
 
 - [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/one-more-lawn/)
-- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/67ce4af5-4975-4f8e-9f0c-e64ab7899433)
+- [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/67ce4af5-4975-4f8e-9f0c-e64ab7899433)
 - [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
@@ -47,7 +47,7 @@ VirusTotal: [1/66](https://www.virustotal.com/gui/file/e71f50bf086d9c1f948da29a3
 ![One More Lawn - Мод-меню](docs/screenshots/cover_wide.png)
 
 ## Установка
-1. **Windows:** распакуйте архив и запустите `OneMoreLawn-Trainer-Setup.exe` -> **«Установить мод-меню»** (ставит `neoru.trainer-ru.omlmod` в `%APPDATA%\One More Lawn\mods\`).
+1. **Windows:** распакуйте архив и запустите `.omlmod (0 .exe)` -> **«Установить мод-меню»** (ставит `neoru.trainer-ru.omlmod` в `%APPDATA%\One More Lawn\mods\`).
 2. **Steam Deck / Linux (Proton):** распакуйте архив и выполните `sh install-steamdeck.sh --install`.
 3. **Вручную:** скопируйте `neoru.trainer-ru.omlmod` в папку модов или перетащите в раздел **Mods**.
 4. В главном меню откройте **Mods**, включите **One More Lawn - Mod Menu RU**, выберите участок и нажмите **«С модами»**. В игре `F1` открывает окно, `Tab` меняет вкладку, мышкой кликается через паузу (`Esc`).
