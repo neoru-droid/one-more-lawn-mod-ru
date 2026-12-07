@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/one-more-lawn/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/67ce4af5-4975-4f8e-9f0c-e64ab7899433)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/one-more-lawn/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/67ce4af5-4975-4f8e-9f0c-e64ab7899433)
 
 # One More Lawn - Mod Menu & Cheat Engine Table (.CT)
 
@@ -30,7 +30,7 @@ VirusTotal: [0/61](https://www.virustotal.com/gui/file/64a8f9ea864020d71043ed7d1
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # One More Lawn - Мод-меню и таблица .CT
 
@@ -41,7 +41,7 @@ VirusTotal: [0/61](https://www.virustotal.com/gui/file/64a8f9ea864020d71043ed7d1
 ## Скачать
 - **[Страница игры и все архивы на Boosty](https://boosty.to/cd_tixo/posts/67ce4af5-4975-4f8e-9f0c-e64ab7899433)**
 - **[Архивы на GitHub Releases](https://github.com/neoru-droid/one-more-lawn-mod-ru/releases/tag/v1.0.0)** · [Как установить](#установка)
-- **Новые релизы и заказ своей игры на [Boosty](https://boosty.to/cd_tixo):** подписка `120 ₽/мес` на все релизы или разовый пост `150 ₽`, своя игра в очередь - `350 ₽`, разбор вне очереди - `750 ₽`.
+- **Обновления и поддержка:** все сборки открыты; следить за фиксами под патчи Steam и поддержать проект можно на [Boosty](https://boosty.to/cd_tixo)
 - **Обновления и новые релизы в Telegram:** [@neoru_droid](https://t.me/neoru_droid)
 
 ![One More Lawn - Мод-меню](docs/screenshots/cover_wide.png)
