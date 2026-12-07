@@ -1,9 +1,13 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/one-more-lawn/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/67ce4af5-4975-4f8e-9f0c-e64ab7899433)
+[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.github.io/games/one-more-lawn/)
 
 # One More Lawn - Mod Menu & Cheat Engine Table (.CT)
 
 In-game F1 mod menu and .CT table v1.0: 2.5x mower speed, 4.4m cutting deck, infinite fuel, 18x18m instant mow, cash, and weather control.
+
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/games/one-more-lawn/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/one-more-lawn-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/67ce4af5-4975-4f8e-9f0c-e64ab7899433)
 
 Interface: RU (EN update planned)
 
@@ -15,16 +19,15 @@ Interface: RU (EN update planned)
 
 ## Install
 
-1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows extract and use `.omlmod` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+1. Download the latest archive from the Showcase page (or the GitHub Releases mirror) and extract the full folder.
+2. On Windows extract and use `.omlmod`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
 VirusTotal: [0/61](https://www.virustotal.com/gui/file/64a8f9ea864020d71043ed7d13b8224e67478759c7a3efd4a5173276e03b051d) (`OneMoreLawn-ModMenu-RU-v1.1.zip`)
 
 ## Links
 
-- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/one-more-lawn/)
+- [Showcase (demo & screenshots)](https://neoru-droid.github.io/games/one-more-lawn/)
 - [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/67ce4af5-4975-4f8e-9f0c-e64ab7899433)
-- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
 
@@ -34,20 +37,22 @@ VirusTotal: [0/61](https://www.virustotal.com/gui/file/64a8f9ea864020d71043ed7d1
 
 # One More Lawn - Мод-меню и таблица .CT
 
-**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/one-more-lawn/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/67ce4af5-4975-4f8e-9f0c-e64ab7899433)**
-
 Скорость косилки `x2.5`, широкая дека `4.4 м`, бесконечное топливо, покос участка `18x18 м`, деньги и смена погоды + таблица `.CT` (`v1.0`, версия `1.0.3`, Windows и Steam Deck).
+
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/one-more-lawn/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/one-more-lawn-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/67ce4af5-4975-4f8e-9f0c-e64ab7899433) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ## Скачать
 - **[Страница игры и все архивы на Boosty](https://boosty.to/cd_tixo/posts/67ce4af5-4975-4f8e-9f0c-e64ab7899433)**
-- **[Архивы на GitHub Releases](https://github.com/neoru-droid/one-more-lawn-mod-ru/releases/tag/v1.0.0)** · [Как установить](#установка)
+- **[Архивы на GitHub Releases](https://github.com/neoru-droid/one-more-lawn-mod-ru/releases/latest)** · [Как установить](#установка)
 - **Обновления и поддержка:** все сборки открыты; следить за фиксами под патчи Steam и поддержать проект можно на [Boosty](https://boosty.to/cd_tixo)
 - **Обновления и новые релизы в Telegram:** [@neoru_droid](https://t.me/neoru_droid)
 
 ![One More Lawn - Мод-меню](docs/screenshots/cover_wide.png)
 
 ## Установка
-1. **Windows:** распакуйте архив и запустите `.omlmod (0 .exe)` -> **«Установить мод-меню»** (ставит `neoru.trainer-ru.omlmod` в `%APPDATA%\One More Lawn\mods\`).
+1. **Windows:** распакуйте архив и запустите `.omlmod` -> **«Установить мод-меню»** (ставит `neoru.trainer-ru.omlmod` в `%APPDATA%\One More Lawn\mods\`).
 2. **Steam Deck / Linux (Proton):** распакуйте архив и выполните `sh install-steamdeck.sh --install`.
 3. **Вручную:** скопируйте `neoru.trainer-ru.omlmod` в папку модов или перетащите в раздел **Mods**.
 4. В главном меню откройте **Mods**, включите **One More Lawn - Mod Menu RU**, выберите участок и нажмите **«С модами»**. В игре `F1` открывает окно, `Tab` меняет вкладку, мышкой кликается через паузу (`Esc`).
