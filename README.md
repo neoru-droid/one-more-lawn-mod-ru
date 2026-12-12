@@ -1,11 +1,11 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.github.io/games/one-more-lawn/)
+[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.com/games/one-more-lawn/)
 
 # One More Lawn - Mod Menu & Cheat Engine Table (.CT)
 
 In-game F1 mod menu and .CT table v1.0: 2.5x mower speed, 4.4m cutting deck, infinite fuel, 18x18m instant mow, cash, and weather control.
 
-**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/games/one-more-lawn/)**
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/games/one-more-lawn/)**
 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/one-more-lawn-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/67ce4af5-4975-4f8e-9f0c-e64ab7899433)
 
@@ -26,9 +26,9 @@ VirusTotal: [0/61](https://www.virustotal.com/gui/file/64a8f9ea864020d71043ed7d1
 
 ## Links
 
-- [Showcase (demo & screenshots)](https://neoru-droid.github.io/games/one-more-lawn/)
+- [Showcase (demo & screenshots)](https://neoru-droid.com/games/one-more-lawn/)
 - [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/67ce4af5-4975-4f8e-9f0c-e64ab7899433)
-- [All games catalog](https://neoru-droid.github.io/en/)
+- [All games catalog](https://neoru-droid.com/en/)
 <!-- NEORU_EN_END -->
 
 ---
@@ -39,7 +39,7 @@ VirusTotal: [0/61](https://www.virustotal.com/gui/file/64a8f9ea864020d71043ed7d1
 
 Скорость косилки `x2.5`, широкая дека `4.4 м`, бесконечное топливо, покос участка `18x18 м`, деньги и смена погоды + таблица `.CT` (`v1.0`, версия `1.0.3`, Windows и Steam Deck).
 
-**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/one-more-lawn/)**
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/one-more-lawn/)**
 
 Зеркало: [GitHub Releases](https://github.com/neoru-droid/one-more-lawn-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/67ce4af5-4975-4f8e-9f0c-e64ab7899433) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
@@ -70,4 +70,4 @@ VirusTotal: [0/61](https://www.virustotal.com/gui/file/64a8f9ea864020d71043ed7d1
 
 Нашли баг после патча - пишите в [Issues](https://github.com/neoru-droid/one-more-lawn-mod-ru/issues).
 
-[Сайт каталога](https://neoru-droid.github.io/) · [Каталог на Boosty](https://boosty.to/cd_tixo/posts/2a55d7e9-0f53-4d93-9f66-280981158dec) · [Telegram](https://t.me/neoru_droid) · [GitHub](https://github.com/neoru-droid) · [MIT](LICENSE) · Автор: `neoru-droid`
+[Сайт каталога](https://neoru-droid.com/) · [Каталог на Boosty](https://boosty.to/cd_tixo/posts/2a55d7e9-0f53-4d93-9f66-280981158dec) · [Telegram](https://t.me/neoru_droid) · [GitHub](https://github.com/neoru-droid) · [MIT](LICENSE) · Автор: `neoru-droid`
